@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "/Users/xarasbir/Library/Application Support/Herd/bin/php84",
+            "args": [
+                "/Users/xarasbir/Sites/asset-tracker-v2/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
